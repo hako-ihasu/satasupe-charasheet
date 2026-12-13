@@ -430,7 +430,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 <!-- 保存／復元 -->
 <section id="save">
 <h2>保存／復元</h2>
-<p class="hint">作ったキャラをファイルに保存できます。保存先は自分の端末だけです（サーバーには送りません）。「保存ファイルをダウンロード」を押すと保存用の画面が開くので、その中の「ファイルを保存する」を押してください（共有リンク版では、ページが枠の中に表示されるため、自動で始まるダウンロードがブラウザに止められることがあります。そのため、自分で直接押せる保存リンクの形にしています）。それでも保存できない場合は、同じ画面の「別タブで開く」から保存するか、中身をコピーしてテキストファイルに貼り、表示されたファイル名で保存してください。保存ファイルには通常／異形どちらの画面のものかが記録され、復元（ファイル選択／ドラッグ＆ドロップ）すると、現在の入力はすべて初期化されてから、対応する画面で読み込まれます（前の行は残りません。旧保存ファイルは通常画面として読み込まれます）。「全てクリア」を押すと、入力してある内容がすべて消えて初期状態に戻ります。</p>
+<p class="hint">作ったキャラをファイルに保存できます。保存先は自分の端末だけです（サーバーには送りません）。「保存ファイルをダウンロード」を押すと保存用の画面が開くので、その中の「ファイルを保存する」を押してください。保存できない場合は、同じ画面の「別タブで開く」から保存するか、中身をコピーしてテキストファイルに貼り、表示されたファイル名で保存してください。保存ファイルには通常／異形どちらの画面のものかが記録され、復元（ファイル選択／ドラッグ＆ドロップ）すると、現在の入力はすべて初期化されてから、対応する画面で読み込まれます（前の行は残りません。旧保存ファイルは通常画面として読み込まれます）。「全てクリア」を押すと、入力してある内容がすべて消えて初期状態に戻ります。</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
   <button type="button" class="btn teal" id="btnDownload">保存ファイルをダウンロード</button>
   <label class="btn" style="display:inline-flex;align-items:center;cursor:pointer">ファイルから読み込む<input type="file" id="fileLoad" accept=".json,.txt" style="display:none"></label>
@@ -474,7 +474,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 <div class="modal-backdrop" id="saveModal" hidden>
   <div class="modal save-modal" role="dialog" aria-modal="true" aria-labelledby="saveModalTitle">
     <p id="saveModalTitle">保存ファイル</p>
-    <p class="save-note">下の「ファイルを保存する」を押すと、「<span id="saveFileName"></span>」がダウンロードされます。共有リンク版では自動ダウンロードがブラウザに止められることがあるため、この画面から直接押す形にしています。それでも保存できない場合は、「別タブで開く」から保存するか、下の中身をコピーしてテキストファイルに貼り、同じファイル名で保存してください（読み込みは「ファイルから読み込む」／ドラッグ＆ドロップでできます）。</p>
+    <p class="save-note">下の「ファイルを保存する」を押すと、「<span id="saveFileName"></span>」がダウンロードされます。保存できない場合は、「別タブで開く」から保存するか、下の中身をコピーしてテキストファイルに貼り、同じファイル名で保存してください（読み込みは「ファイルから読み込む」／ドラッグ＆ドロップでできます）。</p>
     <a class="btn teal save-main-link" id="saveDownloadLink" href="#" download>ファイルを保存する</a>
     <textarea id="saveModalText" readonly aria-label="保存ファイルの中身"></textarea>
     <div class="modal-btns save-btns">
